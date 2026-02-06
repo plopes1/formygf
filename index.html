@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- CUSTOMIZE: Browser tab title -->
     <title>Will You Be My Valentine? 💝</title>
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
     <!-- Styles -->
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <!-- Floating Background Elements -->
     <div class="floating-elements">
@@ -19,21 +23,19 @@
     <!-- Main Content Container -->
     <div class="container">
         <h1 id="valentineTitle"></h1>
-        
-        <!-- Music Player -->
-        <div id="musicControls" class="music-controls">
-            <button id="musicToggle" class="music-btn">🎵 Play Music</button>
-            <audio id="bgMusic" loop>
-                <source id="musicSource" type="audio/mpeg">
-                Your browser does not support the audio element.
-            </audio>
-        </div>
 
-        <!-- First Question -->
+        <!-- Music Player -->
+
+        <!-- Music Player -->
+        <!-- Music Player Removed -->
+
         <div class="question-section" id="question1">
             <h2 id="question1Text"></h2>
-            <button class="cute-btn" onclick="moveButton(this)" id="yesBtn1"></button>
-            <button class="cute-btn" onclick="moveButton(this)" id="noBtn1"></button>
+            <img id="deanReaction" class="dean-reaction" alt="My Reaction">
+            <div class="buttons-container">
+                <button class="cute-btn" onclick="moveButton(this)" id="yesBtn1"></button>
+                <button class="cute-btn" onclick="moveButton(this)" id="noBtn1"></button>
+            </div>
             <!-- CUSTOMIZE: Secret answer text -->
             <div class="secret-answer">
                 <button class="cute-btn special" onclick="showNextQuestion(2)" id="secretAnswerBtn"></button>
@@ -43,11 +45,17 @@
         <!-- Second Question (Love Meter) -->
         <div class="question-section hidden" id="question2">
             <h2 id="question2Text"></h2>
+
+            <!-- Question 2 GIF -->
+            <img id="question2Image" class="celebration-image hidden" alt="Question 2 GIF"
+                style="max-width: 250px; border-radius: 10px; margin: 10px auto; display: block;">
+
             <!-- Love meter settings: min="0" max="10000" -->
             <div class="love-meter">
                 <input type="range" min="0" max="10000" value="100" class="slider" id="loveMeter">
                 <p>
-                    <span class="love-value-container"><span id="startText"></span> (<span id="loveValue">100</span>%)</span>
+                    <span class="love-value-container"><span id="startText"></span> (<span
+                            id="loveValue">100</span>%)</span>
                     <span id="extraLove" class="hidden"></span>
                 </p>
             </div>
@@ -57,15 +65,33 @@
         <!-- Final Question -->
         <div class="question-section hidden" id="question3">
             <h2 id="question3Text"></h2>
-            <button class="cute-btn final-yes" onclick="celebrate()" id="yesBtn3"></button>
-            <button class="cute-btn" onclick="moveButton(this)" id="noBtn3"></button>
+            <img id="question3Image" class="celebration-image hidden" alt="Question GIF">
+            <div class="buttons-container">
+                <button class="cute-btn final-yes" onclick="celebrate()" id="yesBtn3"></button>
+                <button class="cute-btn" onclick="moveButton(this)" id="noBtn3"></button>
+            </div>
         </div>
 
         <!-- CUSTOMIZE: Celebration message -->
         <div class="celebration hidden" id="celebration">
-            <h2 id="celebrationTitle"></h2>
+            <h1 id="celebrationTitle"></h1>
+            <p class="celebration-text" id="daysCounter" style="margin-top: 10px;">
+            </p>
+
+            <img id="celebrationImage" class="celebration-image" alt="Rizz">
+
+            <!-- Hidden Audio Player -->
+            <audio id="celebrationMusic">
+                <source id="celebrationAudioSource" type="audio/mpeg">
+            </audio>
+
             <p class="celebration-text" id="celebrationMessage"></p>
-            <p class="celebration-text" id="celebrationEmojis"></p>
+            <!-- Moved to top -->
+
+            <button class="cute-btn"
+                onclick="window.open('https://open.spotify.com/playlist/5AiQWmOypAkA9W4XEoRymL?si=Dkq46OVsS-CmtqkBYwGiyg&pt=dd5a87713e70b82686658b72d8ddd7c4&pi=yW7R9U_STwypK', '_blank')">
+                <span id="celebrationButtonText"></span>
+            </button>
         </div>
     </div>
 
@@ -74,4 +100,5 @@
     <script src="theme.js"></script>
     <script src="script.js"></script>
 </body>
-</html> 
+
+</html>

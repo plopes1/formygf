@@ -5,53 +5,75 @@
 const CONFIG = {
     // Your Valentine's name that will appear in the title
     // Example: "Jade", "Sarah", "Mike"
-    valentineName: "Jade",
+    // Your Valentine's name that will appear in the title
+    // Example: "Jade", "Sarah", "Mike"
+    valentineName: "Saroca",
+
+    // Nicknames to cycle through
+    nicknames: ["Sara", "Cupcake", "Namorada", "Saroca", "Sarosca"],
 
     // The title that appears in the browser tab
     // You can use emojis! 💝 💖 💗 💓 💞 💕
-    pageTitle: "Will You Be My Valentine? 💝",
+    pageTitle: "oi namorada",
 
     // Floating emojis that appear in the background
     // Find more emojis at: https://emojipedia.org
     floatingEmojis: {
         hearts: ['❤️', '💖', '💝', '💗', '💓'],  // Heart emojis
-        bears: ['🧸', '🐻']                       // Cute bear emojis
+        bears: ['🍒', '🍒', '🍒']                // Cherry emojis
+    },
+
+    // Reaction Images (Dean Norris)
+    deanImages: {
+        happy: "img/Dean Norris Happy.jpg",
+        sad: "img/Dean Norris Sad.jpg"
     },
 
     // Questions and answers
     // Customize each question and its possible responses
     questions: {
         first: {
-            text: "Do you like me?",                                    // First interaction
-            yesBtn: "Yes",                                             // Text for "Yes" button
-            noBtn: "No",                                               // Text for "No" button
-            secretAnswer: "I don't like you, I love you! ❤️"           // Secret hover message
+            text: "Você gosta de mim?",                                 // First interaction
+            yesBtn: "Sim",                                             // Text for "Yes" button
+            noBtn: "Não",                                              // Text for "No" button
+            secretAnswer: "Não gosto, eu te amo!"                   // Secret hover message
         },
         second: {
-            text: "How much do you love me?",                          // For the love meter
-            startText: "This much!",                                   // Text before the percentage
-            nextBtn: "Next ❤️"                                         // Text for the next button
+            text: "O quanto você me ama?",                             // For the love meter
+            startText: "Desse tanto!",                                 // Text before the percentage
+            nextBtn: "Próximo ❤️",                                     // Text for the next button
+            image: "song/macaco.gif"                                   // GIF for Q2
         },
         third: {
-            text: "Will you be my Valentine on February 14th, 2025? 🌹", // The big question!
-            yesBtn: "Yes!",                                             // Text for "Yes" button
-            noBtn: "No"                                                 // Text for "No" button
+            text: "Aceita fazer cabaninha comigo dia 07/02/2026? ⛺",                   // The big question!
+            yesBtn: "Sim!",                                            // Text for "Yes" button
+            noBtn: "Não",                                               // Text for "No" button
+            image: "img/cat.gif"                                       // Image to show
         }
     },
 
     // Love meter messages
     // They show up depending on how far they slide the meter
     loveMessages: {
-        extreme: "WOOOOW You love me that much?? 🥰🚀💝",  // Shows when they go past 5000%
-        high: "To infinity and beyond! 🚀💝",              // Shows when they go past 1000%
-        normal: "And beyond! 🥰"                           // Shows when they go past 100%
+        extreme: "UAAAAU Você me ama tudo isso?? 🥰🚀💝",  // Shows when they go past 5000%
+        high: "BASTANTAO, BEM DO MUITO 🚀💝",              // Shows when they go past 1000%
+        normal: "ama um pitiquinho :("                     // Shows when they go past 100%
     },
 
     // Messages that appear after they say "Yes!"
     celebration: {
-        title: "Yay! I'm the luckiest person in the world! 🎉💝💖💝💓",
-        message: "Now come get your gift, a big warm hug and a huge kiss!",
-        emojis: "🎁💖🤗💝💋❤️💕"  // These will bounce around
+        title: "Confirmado, te amo!",
+        message: "Dia 07/02 às 19h30, na minha casa📍 \n (não esquece nada)",
+        emojis: "😏🎷🎶",
+        image: "img/rizz.gif",
+        sound: "song/careless_whispers.mp3",
+        buttonText: "Playlist🔞"
+    },
+
+    // Days Counter
+    daysCounter: {
+        startDate: "2024-01-27",
+        message: "{days} dias de nós dois sendo um casal brega"
     },
 
     // Color scheme for the website
